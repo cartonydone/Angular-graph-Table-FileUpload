@@ -39,9 +39,4 @@ Welcome to this Angular project focused on **data visualization**, **table manag
 - **File Upload:** Angular-based file upload logic with simulation.
 - **Minimal UI Design:** Focus on clarity and usability.
 
-## How to Run
 
-1. Clone the repository:
-
-   ```bash
-   git clone https://github.com/walidbosso/Angular-graph-Table-FileUpload.git
