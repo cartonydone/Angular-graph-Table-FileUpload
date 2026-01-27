@@ -255,7 +255,6 @@ This project is licensed under the Apache License 2.0 - see the [LICENSE](LICENS
 
 **Priyanshu Singh**
 
-- 📧 Email: [Contact via GitHub](ps2001@bu.edu)
 - 📱 Phone: +1 617 937 9810
 
 
